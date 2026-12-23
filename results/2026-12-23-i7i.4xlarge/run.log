@@ -1,0 +1,1313 @@
+fio depth 128
+fio depth 512
+fio depth 1024
+### total: 124 benchmark runs, estimated 80 min
+### repeat 1: 42 runs
+run 1 prefill/mc128 x 4 prefill 1 x 128 u=0.33 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:27:55.990877  5819 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7109c9fff000 size=14680064 pieces=1
+I20261223 10:27:55.995628  5819 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:27:55.995638  5819 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7109c9fff000 size=14680064
+I20261223 10:27:56.011410  5820 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:27:56.012382  5822 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:27:56.012388  5821 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:27:56.012387  5823 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 2 decode/pread x 128 (repeat 1)
+run 3 decode/pread x 128 (repeat 1)
+run 4 decode/refill 4 x 255 (repeat 1)
+run 5 prefill/refill 4 x 128 prefill 2 x 128 u=0.71 (repeat 1)
+run 6 decode/refill 4 x 128 (repeat 1)
+run 7 prefill/mc32 x 16 prefill 16 x 32 u=0.71 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:30:59.742811  6404 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x77f754bff000 size=46137344 pieces=1
+I20261223 10:30:59.746805  6404 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.746815  6404 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x77f754bff000 size=46137344
+I20261223 10:30:59.762221  6405 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.762665  6407 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.762722  6415 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.762926  6411 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.762934  6406 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.762971  6410 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.762980  6412 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.763043  6416 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.763056  6418 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.763461  6408 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.763491  6409 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.763520  6419 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.763650  6414 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.763650  6413 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.766561  6424 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.766817  6436 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.766841  6437 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.766889  6417 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.769675  6432 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.770697  6429 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.770705  6420 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.774741  6428 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.774789  6423 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.777506  6426 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.778501  6425 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.778591  6433 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.778676  6421 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.778883  6430 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.779105  6427 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.779439  6431 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:30:59.779778  6422 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 8 prefill/refill 4 x 128 prefill 1 x 64 u=0.71 (repeat 1)
+run 9 decode/mc128 x 4 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:32:04.469020  6560 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7200f65ff000 size=12582912 pieces=1
+I20261223 10:32:04.474560  6560 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:32:04.474578  6560 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7200f65ff000 size=12582912
+I20261223 10:32:04.490345  6563 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:32:04.490345  6561 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:32:04.490339  6562 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 10 prefill/mc32 x 16 prefill 8 x 32 u=0.33 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:32:35.107584  6581 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7534f2bff000 size=29360128 pieces=1
+I20261223 10:32:35.112869  6581 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.112887  6581 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7534f2bff000 size=29360128
+I20261223 10:32:35.128383  6582 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.128734  6584 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.128774  6586 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.128937  6583 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.129122  6585 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.129228  6589 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.129262  6587 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.129560  6588 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130004  6591 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130028  6590 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130357  6597 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130365  6599 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130537  6602 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130558  6600 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130626  6604 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130813  6603 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130813  6601 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130883  6605 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130960  6606 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.130982  6607 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.131014  6608 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.131143  6610 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:32:35.131155  6609 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 11 prefill/mc32 x 16 prefill 4 x 32 u=0.33 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:33:05.910115  6695 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7613373ff000 size=20971520 pieces=1
+I20261223 10:33:05.914045  6695 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.914055  6695 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7613373ff000 size=20971520
+I20261223 10:33:05.929028  6696 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.929033  6697 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.929061  6699 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.929073  6698 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.930049  6710 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.930164  6711 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.930194  6706 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.930233  6704 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.930388  6705 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.930547  6700 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.931083  6713 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.931210  6708 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.931262  6702 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.931463  6703 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.931497  6707 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.931519  6701 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.931739  6714 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.931762  6712 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:05.931752  6709 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 12 decode/mc32 x 16 no-register (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:33:36.686244  6723 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.692186  6726 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.692206  6724 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.692606  6728 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.692621  6732 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.692718  6753 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.692981  6730 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.692991  6747 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.693135  6729 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.693801  6727 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.694080  6751 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.694090  6731 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.694128  6735 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.694341  6733 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.694602  6725 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:33:36.694819  6749 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 13 prefill/mc32 x 16 prefill 8 x 32 u=0.71 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:34:07.140363  6842 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x726031dff000 size=29360128 pieces=1
+I20261223 10:34:07.145293  6842 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.145310  6842 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x726031dff000 size=29360128
+I20261223 10:34:07.160749  6843 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.161056  6844 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.161252  6848 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.161340  6845 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.161537  6849 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.161670  6846 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.161823  6850 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.161854  6847 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162317  6851 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162457  6852 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162544  6853 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162572  6855 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162735  6860 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162761  6857 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162772  6859 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162793  6861 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162838  6862 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162930  6864 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.162995  6865 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.163033  6866 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.163058  6867 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.163084  6868 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:34:07.163664  6863 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 14 prefill/refill 4 x 128 prefill 4 x 128 u=0.33 (repeat 1)
+run 15 decode/mc32 x 8 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:35:09.736284  6975 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7509827ff000 size=12582912 pieces=1
+I20261223 10:35:09.742043  6975 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:35:09.742062  6975 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7509827ff000 size=12582912
+I20261223 10:35:09.759001  6981 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:35:09.759044  6976 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:35:09.759299  6980 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:35:09.759500  6982 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:35:09.759689  6977 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:35:09.759895  6978 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:35:09.760073  6979 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 16 decode/refill 16 x 32 (repeat 1)
+run 17 decode/mc32 x 4 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:36:10.836783  7099 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x751a86bff000 size=12582912 pieces=1
+I20261223 10:36:10.841766  7099 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:36:10.841779  7099 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x751a86bff000 size=12582912
+I20261223 10:36:10.858489  7100 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:36:10.858506  7101 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:36:10.858510  7102 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 18 mmap/mmap x 128 capped 8G (repeat 1)
+run 19 prefill/mc128 x 4 prefill 1 x 128 u=0.71 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:37:50.053314  7410 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7ddbc2dff000 size=14680064 pieces=1
+I20261223 10:37:50.058815  7410 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:37:50.058833  7410 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7ddbc2dff000 size=14680064
+I20261223 10:37:50.074432  7411 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:37:50.075500  7413 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:37:50.075512  7412 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:37:50.075522  7414 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 20 prefill/mc32 x 16 prefill 4 x 32 u=0.71 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:38:20.600117  7503 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7640e4bff000 size=20971520 pieces=1
+I20261223 10:38:20.606004  7503 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.606022  7503 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7640e4bff000 size=20971520
+I20261223 10:38:20.621776  7504 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.621951  7506 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.622102  7505 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.622236  7507 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.622613  7511 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623099  7513 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623275  7521 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623327  7508 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623569  7512 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623631  7522 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623679  7519 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623746  7524 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623772  7525 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623908  7510 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623903  7520 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623932  7523 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623900  7509 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623912  7515 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:20.623941  7518 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 21 prefill/mc32 x 16 prefill 2 x 32 u=0.33 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:38:52.110697  7533 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x77820cbff000 size=16777216 pieces=1
+I20261223 10:38:52.116144  7533 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.116163  7533 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x77820cbff000 size=16777216
+I20261223 10:38:52.130673  7534 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.130702  7535 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.132201  7550 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.132328  7540 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.132404  7547 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.132423  7539 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.132438  7544 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.132457  7537 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.132771  7543 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.132787  7546 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.132817  7538 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.133013  7548 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.133021  7541 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.133029  7542 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.133005  7549 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.133047  7545 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:38:52.133059  7536 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 22 prefill/mc32 x 16 prefill 16 x 32 u=0.33 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:39:22.746613  7702 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x71e44b5ff000 size=46137344 pieces=1
+I20261223 10:39:22.751602  7702 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.751617  7702 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x71e44b5ff000 size=46137344
+I20261223 10:39:22.767244  7703 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.767555  7705 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.767738  7712 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.767930  7708 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768096  7710 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768350  7711 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768370  7713 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768460  7706 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768503  7704 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768522  7715 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768527  7714 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768569  7716 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768589  7707 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.768610  7709 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.771622  7718 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.774526  7717 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.775596  7719 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.775961  7724 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.775985  7726 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.776096  7725 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.776131  7727 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.776273  7733 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.776360  7722 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.777035  7723 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.777606  7732 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.778535  7737 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.779192  7721 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.779222  7738 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.779500  7729 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.779548  7735 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:39:22.782490  7731 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 23 decode/mc255 x 4 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:39:54.908816  7753 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x74980fdff000 size=12582912 pieces=1
+I20261223 10:39:54.914049  7753 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+I20261223 10:39:54.914068  7753 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x74980fdff000 size=12582912
+I20261223 10:39:54.930418  7755 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+I20261223 10:39:54.930426  7754 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+I20261223 10:39:54.930687  7756 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+run 24 prefill/mc128 x 4 prefill 2 x 128 u=0.33 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:40:25.372349  7858 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7e4c5c5ff000 size=16777216 pieces=1
+I20261223 10:40:25.377884  7858 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:40:25.377904  7858 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7e4c5c5ff000 size=16777216
+I20261223 10:40:25.393448  7860 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:40:25.393451  7859 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:40:25.394425  7863 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:40:25.394431  7862 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:40:25.394428  7861 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 25 prefill/refill 4 x 128 prefill 2 x 128 u=0.33 (repeat 1)
+run 26 mmap/mmap x 128 uncapped (repeat 1)
+run 27 decode/mc32 x 16 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:42:36.651572  8182 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7cefe29ff000 size=6291456 pieces=1
+I20261223 10:42:36.655529  8182 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.655539  8182 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7cefe29ff000 size=6291456
+I20261223 10:42:36.664497  8194 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.664521  8195 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.664541  8191 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.664842  8196 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.664922  8186 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.664928  8185 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.665122  8188 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.665406  8183 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.665515  8189 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.665540  8193 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.665861  8184 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.666002  8190 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.666023  8187 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.666162  8197 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:42:36.666231  8192 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 28 decode/mc32 x 16 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:43:07.262439  8208 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7f78dcdff000 size=12582912 pieces=1
+I20261223 10:43:07.267436  8208 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.267447  8208 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7f78dcdff000 size=12582912
+I20261223 10:43:07.283795  8222 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.283825  8221 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.283854  8218 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.283882  8212 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.284125  8216 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.284312  8209 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.284695  8211 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.284727  8210 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.284729  8219 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.284720  8217 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.284744  8215 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.284895  8214 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.284911  8223 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.285167  8220 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:43:07.285367  8213 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 29 mmap/mmap x 16 uncapped (repeat 1)
+run 30 prefill/mc32 x 16 prefill 2 x 32 u=0.71 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:44:46.705152  8408 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x70cf75bff000 size=16777216 pieces=1
+I20261223 10:44:46.710018  8408 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.710036  8408 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x70cf75bff000 size=16777216
+I20261223 10:44:46.726137  8409 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.726241  8410 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727595  8419 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727645  8424 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727730  8423 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727739  8421 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727746  8425 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727800  8418 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727813  8417 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727805  8422 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727840  8420 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727856  8412 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727870  8415 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727887  8413 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727907  8416 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727926  8414 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:44:46.727957  8411 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 31 prefill/mc128 x 4 prefill 4 x 128 u=0.71 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:45:17.511405  8510 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7caa323ff000 size=20971520 pieces=1
+I20261223 10:45:17.516916  8510 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:45:17.516934  8510 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7caa323ff000 size=20971520
+I20261223 10:45:17.532408  8511 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:45:17.532490  8512 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:45:17.532574  8513 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:45:17.532640  8514 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:45:17.533641  8517 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:45:17.533655  8515 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:45:17.533644  8516 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 32 decode/mc32 x 4 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:45:48.895776  8528 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x71e855fff000 size=6291456 pieces=1
+I20261223 10:45:48.901077  8528 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:45:48.901094  8528 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x71e855fff000 size=6291456
+I20261223 10:45:48.909552  8531 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:45:48.909581  8530 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:45:48.909588  8529 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 33 decode/refill 4 x 64 (repeat 1)
+run 34 prefill/refill 4 x 128 prefill 4 x 128 u=0.71 (repeat 1)
+run 35 prefill/refill 4 x 128 prefill 1 x 128 u=0.33 (repeat 1)
+run 36 decode/mc32 x 8 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:47:51.854422  8780 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x732d38dff000 size=6291456 pieces=1
+I20261223 10:47:51.860502  8780 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:47:51.860515  8780 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x732d38dff000 size=6291456
+I20261223 10:47:51.869115  8783 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:47:51.869127  8782 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:47:51.869158  8784 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:47:51.869313  8785 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:47:51.869462  8786 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:47:51.869483  8781 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:47:51.869494  8787 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 37 prefill/refill 4 x 128 prefill 1 x 64 u=0.33 (repeat 1)
+run 38 prefill/mc128 x 4 prefill 2 x 128 u=0.71 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:48:52.965327  8891 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7bd62edff000 size=16777216 pieces=1
+I20261223 10:48:52.969290  8891 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:48:52.969300  8891 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7bd62edff000 size=16777216
+I20261223 10:48:52.984705  8892 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:48:52.984841  8893 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:48:52.985828  8894 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:48:52.985844  8896 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:48:52.985847  8895 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 39 mmap/mmap x 16 capped 8G (repeat 1)
+run 40 prefill/refill 4 x 128 prefill 1 x 128 u=0.71 (repeat 1)
+run 41 prefill/mc128 x 4 prefill 4 x 128 u=0.33 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:51:02.802634  9152 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x72ce599ff000 size=20971520 pieces=1
+I20261223 10:51:02.807456  9152 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:51:02.807497  9152 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x72ce599ff000 size=20971520
+I20261223 10:51:02.823371  9153 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:51:02.823731  9156 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:51:02.823884  9155 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:51:02.824117  9154 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:51:02.824590  9157 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:51:02.824826  9158 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:51:02.824829  9159 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 42 decode/mc64 x 4 (repeat 1)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:51:33.529601  9246 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7deecd1ff000 size=12582912 pieces=1
+I20261223 10:51:33.534775  9246 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+I20261223 10:51:33.534796  9246 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7deecd1ff000 size=12582912
+I20261223 10:51:33.550868  9247 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+I20261223 10:51:33.550884  9249 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+I20261223 10:51:33.550889  9248 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+### repeat 2: 41 runs
+run 43 decode/mc32 x 8 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:52:04.173558  9268 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7470ca5ff000 size=6291456 pieces=1
+I20261223 10:52:04.178786  9268 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:04.178805  9268 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7470ca5ff000 size=6291456
+I20261223 10:52:04.187403  9272 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:04.187449  9269 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:04.187588  9273 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:04.187767  9274 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:04.188118  9271 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:04.188287  9275 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:04.188493  9270 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 44 prefill/mc32 x 16 prefill 2 x 32 u=0.33 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:52:34.633183  9361 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x779c5adff000 size=16777216 pieces=1
+I20261223 10:52:34.638285  9361 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.638304  9361 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x779c5adff000 size=16777216
+I20261223 10:52:34.653179  9362 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.653265  9363 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654377  9370 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654409  9377 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654457  9378 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654482  9368 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654489  9365 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654651  9364 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654668  9366 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654692  9371 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654685  9375 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654716  9376 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654733  9372 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654742  9369 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654913  9373 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654924  9374 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:52:34.654922  9367 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 45 prefill/refill 4 x 128 prefill 1 x 64 u=0.71 (repeat 2)
+run 46 prefill/mc128 x 4 prefill 4 x 128 u=0.71 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:53:35.948153  9490 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x782e0c7ff000 size=20971520 pieces=1
+I20261223 10:53:35.953542  9490 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:53:35.953555  9490 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x782e0c7ff000 size=20971520
+I20261223 10:53:35.969062  9491 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:53:35.969187  9493 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:53:35.969201  9492 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:53:35.969206  9494 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:53:35.970191  9495 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:53:35.970212  9497 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:53:35.970240  9496 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 47 prefill/mc32 x 16 prefill 4 x 32 u=0.33 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:54:06.938558  9506 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x79305f7ff000 size=20971520 pieces=1
+I20261223 10:54:06.943815  9506 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.943830  9506 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x79305f7ff000 size=20971520
+I20261223 10:54:06.959093  9507 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.959364  9510 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.959381  9508 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.959383  9509 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960502  9523 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960518  9519 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960531  9518 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960729  9525 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960758  9516 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960774  9514 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960783  9521 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960798  9522 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960819  9517 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960837  9520 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960870  9511 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960889  9524 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960915  9515 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960918  9512 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:54:06.960949  9513 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 48 prefill/mc128 x 4 prefill 2 x 128 u=0.33 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:54:37.750286  9611 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7ab7e6dff000 size=16777216 pieces=1
+I20261223 10:54:37.755960  9611 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:54:37.755978  9611 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7ab7e6dff000 size=16777216
+I20261223 10:54:37.771548  9612 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:54:37.771607  9613 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:54:37.772787  9616 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:54:37.772871  9615 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:54:37.772971  9614 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 49 prefill/mc32 x 16 prefill 16 x 32 u=0.71 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:55:08.567781  9626 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7d70025ff000 size=46137344 pieces=1
+I20261223 10:55:08.572732  9626 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.572744  9626 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7d70025ff000 size=46137344
+I20261223 10:55:08.587704  9627 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.587898  9633 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.588527  9641 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.588579  9632 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.588619  9635 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.588685  9637 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.588693  9638 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.588768  9628 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.588833  9629 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.588836  9634 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.589036  9639 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.589058  9642 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.589073  9636 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.589229  9630 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.589282  9640 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.589395  9631 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.589705  9644 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.589874  9643 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.595717  9651 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.595870  9652 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596062  9649 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596225  9650 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596362  9648 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596727  9653 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596747  9657 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596720  9660 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596721  9654 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596751  9658 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596760  9659 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596760  9655 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:08.596752  9656 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 50 decode/mc32 x 4 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:55:42.526505  9745 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x726b74fff000 size=12582912 pieces=1
+I20261223 10:55:42.531080  9745 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:42.531100  9745 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x726b74fff000 size=12582912
+I20261223 10:55:42.547114  9747 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:42.547130  9746 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:55:42.547122  9748 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 51 decode/pread x 128 (repeat 2)
+run 52 prefill/mc128 x 4 prefill 2 x 128 u=0.71 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:56:43.603606  9976 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7449f05ff000 size=16777216 pieces=1
+I20261223 10:56:43.609073  9976 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:56:43.609091  9976 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7449f05ff000 size=16777216
+I20261223 10:56:43.624511  9977 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:56:43.624578  9978 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:56:43.625574  9979 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:56:43.625603  9981 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:56:43.625607  9980 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 53 prefill/mc32 x 16 prefill 2 x 32 u=0.71 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:57:14.547575  9997 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7bb7aebff000 size=16777216 pieces=1
+I20261223 10:57:14.552119  9997 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.552134  9997 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7bb7aebff000 size=16777216
+I20261223 10:57:14.566550  9998 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.566598  9999 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.567751 10011 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.567786 10003 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.567899 10004 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.567956 10005 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.567968 10002 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568120 10012 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568127 10000 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568141 10006 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568151 10009 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568173 10013 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568195 10008 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568207 10007 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568223 10014 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568241 10001 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:57:14.568440 10010 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 54 decode/mc255 x 4 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:57:45.168871 10099 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x72bd68bff000 size=12582912 pieces=1
+I20261223 10:57:45.174027 10099 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+I20261223 10:57:45.174046 10099 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x72bd68bff000 size=12582912
+I20261223 10:57:45.190236 10101 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+I20261223 10:57:45.190244 10100 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+I20261223 10:57:45.190505 10102 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+run 55 prefill/mc32 x 16 prefill 8 x 32 u=0.71 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:58:15.806495 10123 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7752a0bff000 size=29360128 pieces=1
+I20261223 10:58:15.811992 10123 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.812011 10123 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7752a0bff000 size=29360128
+I20261223 10:58:15.827656 10124 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.827739 10125 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.827836 10130 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.828091 10126 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.828260 10128 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.828284 10131 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.828306 10129 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.828382 10127 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.828939 10146 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.828979 10139 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829078 10144 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829110 10133 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829154 10140 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829185 10145 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829162 10136 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829212 10141 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829218 10143 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829231 10132 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829224 10142 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829211 10138 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.829547 10137 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.830590 10134 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:58:15.830724 10135 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 56 prefill/mc128 x 4 prefill 4 x 128 u=0.33 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:58:47.329685 10232 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7e03c89ff000 size=20971520 pieces=1
+I20261223 10:58:47.334900 10232 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:58:47.334919 10232 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7e03c89ff000 size=20971520
+I20261223 10:58:47.349692 10233 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:58:47.349822 10235 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:58:47.349829 10234 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:58:47.349830 10236 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:58:47.350836 10237 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:58:47.350840 10239 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 10:58:47.350843 10238 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 57 prefill/mc32 x 16 prefill 4 x 32 u=0.71 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:59:18.237537 10248 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x72bc421ff000 size=20971520 pieces=1
+I20261223 10:59:18.242892 10248 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.242909 10248 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x72bc421ff000 size=20971520
+I20261223 10:59:18.257970 10249 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.258091 10251 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.258113 10250 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.258656 10252 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.259132 10266 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.259356 10264 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.259613 10262 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.259634 10259 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.259811 10256 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.259894 10267 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.259913 10265 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.260105 10263 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.260115 10253 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.260123 10261 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.260138 10260 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.260155 10255 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.260170 10257 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.260165 10258 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:18.260175 10254 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 58 prefill/mc32 x 16 prefill 8 x 32 u=0.33 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 10:59:49.441954 10352 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7af9653ff000 size=29360128 pieces=1
+I20261223 10:59:49.447070 10352 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.447082 10352 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7af9653ff000 size=29360128
+I20261223 10:59:49.461866 10353 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.461917 10354 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.462028 10359 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.462460 10360 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.462606 10357 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.462798 10358 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.462805 10355 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.462808 10356 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463004 10363 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463038 10365 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463106 10362 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463193 10366 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463246 10361 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463258 10364 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463306 10372 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463322 10368 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463349 10376 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463392 10378 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463452 10379 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463580 10380 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463641 10381 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463644 10382 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 10:59:49.463687 10383 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 59 prefill/mc128 x 4 prefill 1 x 128 u=0.71 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:00:20.185425 10397 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x76d4cb5ff000 size=14680064 pieces=1
+I20261223 11:00:20.190557 10397 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:00:20.190575 10397 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x76d4cb5ff000 size=14680064
+I20261223 11:00:20.205191 10398 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:00:20.206264 10400 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:00:20.206270 10399 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:00:20.206270 10401 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 60 decode/refill 4 x 128 (repeat 2)
+run 61 decode/refill 4 x 255 (repeat 2)
+run 62 decode/mc128 x 4 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:01:52.028015 10631 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7dccb41ff000 size=12582912 pieces=1
+I20261223 11:01:52.032994 10631 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:01:52.033013 10631 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7dccb41ff000 size=12582912
+I20261223 11:01:52.049602 10632 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:01:52.049607 10634 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:01:52.049595 10633 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 63 prefill/mc32 x 16 prefill 16 x 32 u=0.33 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:02:22.657837 10650 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7948d33ff000 size=46137344 pieces=1
+I20261223 11:02:22.663080 10650 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.663098 10650 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7948d33ff000 size=46137344
+I20261223 11:02:22.678025 10651 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.678187 10660 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.678664 10655 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.678938 10659 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.679067 10658 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.679095 10652 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.679175 10663 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.679335 10666 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.679405 10662 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.679571 10665 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.679826 10653 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.679946 10654 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680002 10664 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680702 10676 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680730 10677 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680033 10657 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680045 10656 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680099 10661 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680382 10667 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.681510 10681 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.681578 10678 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.681625 10679 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.681669 10683 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680403 10668 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680501 10670 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680552 10671 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680483 10669 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680627 10674 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680684 10675 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.681525 10672 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:02:22.680589 10673 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 64 prefill/refill 4 x 128 prefill 4 x 128 u=0.71 (repeat 2)
+run 65 decode/mc32 x 16 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:03:25.739292 10853 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x765e64fff000 size=12582912 pieces=1
+I20261223 11:03:25.743237 10853 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.743247 10853 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x765e64fff000 size=12582912
+I20261223 11:03:25.759580 10863 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.759719 10855 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.759850 10856 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.759995 10857 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760026 10860 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760241 10859 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760255 10865 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760455 10858 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760488 10862 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760509 10867 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760690 10866 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760867 10854 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760871 10868 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760887 10861 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:03:25.760879 10864 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 66 prefill/refill 4 x 128 prefill 2 x 128 u=0.71 (repeat 2)
+run 67 prefill/mc128 x 4 prefill 1 x 128 u=0.33 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:04:27.141745 10977 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7d17037ff000 size=14680064 pieces=1
+I20261223 11:04:27.147064 10977 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:04:27.147084 10977 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7d17037ff000 size=14680064
+I20261223 11:04:27.162598 10978 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:04:27.163652 10980 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:04:27.163676 10979 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:04:27.163682 10981 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 68 decode/mc64 x 4 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:04:57.679767 11072 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7792373ff000 size=12582912 pieces=1
+I20261223 11:04:57.684971 11072 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+I20261223 11:04:57.684989 11072 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7792373ff000 size=12582912
+I20261223 11:04:57.700675 11074 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+I20261223 11:04:57.700681 11073 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+I20261223 11:04:57.700686 11075 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+run 69 decode/mc32 x 16 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:05:28.297854 11095 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7598e9dff000 size=6291456 pieces=1
+I20261223 11:05:28.303102 11095 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.303117 11095 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7598e9dff000 size=6291456
+I20261223 11:05:28.312083 11107 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.312148 11097 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.312371 11099 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.312708 11096 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.312915 11106 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.312922 11101 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.312953 11104 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.313112 11102 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.313114 11109 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.313151 11103 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.313164 11098 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.313153 11100 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.313186 11105 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.313169 11110 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:05:28.313194 11108 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 70 prefill/refill 4 x 128 prefill 1 x 128 u=0.71 (repeat 2)
+run 71 mmap/mmap x 128 uncapped (repeat 2)
+run 72 decode/pread x 128 (repeat 2)
+run 73 decode/refill 16 x 32 (repeat 2)
+run 74 decode/mc32 x 4 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:08:40.595247 11666 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x77f9a71ff000 size=6291456 pieces=1
+I20261223 11:08:40.599445 11666 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:08:40.599484 11666 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x77f9a71ff000 size=6291456
+I20261223 11:08:40.608103 11669 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:08:40.608121 11668 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:08:40.608127 11667 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 75 mmap/mmap x 16 uncapped (repeat 2)
+run 76 prefill/refill 4 x 128 prefill 2 x 128 u=0.33 (repeat 2)
+run 77 mmap/mmap x 128 capped 8G (repeat 2)
+run 78 mmap/mmap x 16 capped 8G (repeat 2)
+run 79 prefill/refill 4 x 128 prefill 1 x 128 u=0.33 (repeat 2)
+run 80 decode/refill 4 x 64 (repeat 2)
+run 81 prefill/refill 4 x 128 prefill 1 x 64 u=0.33 (repeat 2)
+run 82 decode/mc32 x 8 (repeat 2)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:14:39.491803 12451 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x729778bff000 size=12582912 pieces=1
+I20261223 11:14:39.496752 12451 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:14:39.496764 12451 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x729778bff000 size=12582912
+I20261223 11:14:39.512921 12454 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:14:39.512977 12455 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:14:39.513128 12452 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:14:39.513267 12456 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:14:39.513581 12458 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:14:39.513599 12453 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:14:39.513780 12457 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 83 prefill/refill 4 x 128 prefill 4 x 128 u=0.33 (repeat 2)
+### repeat 3: 41 runs
+run 84 decode/refill 4 x 255 (repeat 3)
+run 85 prefill/mc32 x 16 prefill 4 x 32 u=0.33 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:16:11.314261 12668 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7c24d77ff000 size=20971520 pieces=1
+I20261223 11:16:11.318370 12668 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.318379 12668 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7c24d77ff000 size=20971520
+I20261223 11:16:11.334120 12669 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.334221 12671 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.334235 12670 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.334236 12672 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.335177 12683 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.335233 12684 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.335295 12677 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.335382 12689 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.335613 12676 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.335636 12686 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.335955 12673 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.336009 12674 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.336072 12675 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.336061 12678 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.336079 12681 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.336102 12680 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.336104 12685 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.336103 12682 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:11.336109 12679 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 86 prefill/mc32 x 16 prefill 2 x 32 u=0.33 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:16:42.100490 12709 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x77a485bff000 size=16777216 pieces=1
+I20261223 11:16:42.104554 12709 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.104564 12709 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x77a485bff000 size=16777216
+I20261223 11:16:42.119449 12710 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.119451 12711 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.120410 12723 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.120683 12725 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.120824 12722 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121266 12726 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121273 12719 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121294 12718 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121311 12712 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121343 12720 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121447 12713 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121461 12714 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121493 12724 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121517 12721 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121537 12717 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121707 12715 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:16:42.121915 12716 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 87 prefill/mc128 x 4 prefill 2 x 128 u=0.71 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:17:12.916991 12817 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x79c5da3ff000 size=16777216 pieces=1
+I20261223 11:17:12.922030 12817 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:12.922049 12817 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x79c5da3ff000 size=16777216
+I20261223 11:17:12.937584 12818 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:12.937640 12819 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:12.938601 12820 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:12.938627 12821 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:12.938927 12822 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 88 prefill/mc128 x 4 prefill 2 x 128 u=0.33 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:17:43.983899 12834 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7334aa3ff000 size=16777216 pieces=1
+I20261223 11:17:43.989486 12834 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:43.989500 12834 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7334aa3ff000 size=16777216
+I20261223 11:17:44.004833 12835 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:44.004837 12836 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:44.005818 12838 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:44.005824 12839 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:17:44.006098 12837 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 89 prefill/mc32 x 16 prefill 8 x 32 u=0.33 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:18:14.602778 12929 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x78be3b1ff000 size=29360128 pieces=1
+I20261223 11:18:14.606961 12929 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.606973 12929 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x78be3b1ff000 size=29360128
+I20261223 11:18:14.622306 12930 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.622485 12932 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.622907 12936 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.622916 12931 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.622924 12937 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.623123 12935 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.623718 12934 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.623826 12939 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.623916 12933 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624053 12941 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624071 12940 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624084 12938 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624153 12943 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624171 12948 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624202 12949 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624214 12950 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624078 12945 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624258 12951 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624328 12953 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624349 12952 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624388 12954 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624423 12947 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:14.624432 12955 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 90 prefill/mc32 x 16 prefill 16 x 32 u=0.71 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:18:45.394168 12963 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7f6b631ff000 size=46137344 pieces=1
+I20261223 11:18:45.399417 12963 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.399428 12963 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7f6b631ff000 size=46137344
+I20261223 11:18:45.413827 12964 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.414263 12971 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.414489 12970 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.414510 12967 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.414660 12968 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.414718 12972 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.414808 12979 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.415097 12974 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.415402 12969 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.418533 12973 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.418558 12975 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.418617 12965 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.418687 12978 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.418732 12992 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.418835 12989 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.418867 12983 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.418902 12988 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.418915 12991 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.419000 12980 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.419029 12984 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.419065 12987 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.419095 12966 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.419106 12976 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.422641 12986 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.422677 12993 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.423584 12981 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.424515 12977 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.426489 12985 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.426501 12990 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.426560 12997 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:18:45.426628 12982 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 91 mmap/mmap x 128 uncapped (repeat 3)
+run 92 decode/mc255 x 4 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:20:29.299345 13298 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x73c2a35ff000 size=12582912 pieces=1
+I20261223 11:20:29.304509 13298 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+I20261223 11:20:29.304524 13298 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x73c2a35ff000 size=12582912
+I20261223 11:20:29.321847 13299 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+I20261223 11:20:29.321853 13300 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+I20261223 11:20:29.321858 13301 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=255
+run 93 decode/refill 4 x 128 (repeat 3)
+run 94 prefill/refill 4 x 128 prefill 1 x 64 u=0.33 (repeat 3)
+run 95 decode/mc128 x 4 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:22:01.088770 13490 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7e37189ff000 size=12582912 pieces=1
+I20261223 11:22:01.092748 13490 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:22:01.092761 13490 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7e37189ff000 size=12582912
+I20261223 11:22:01.108840 13491 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:22:01.108848 13492 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:22:01.108845 13493 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 96 mmap/mmap x 128 capped 8G (repeat 3)
+run 97 prefill/mc32 x 16 prefill 8 x 32 u=0.71 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:23:40.135741 13848 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7107b15ff000 size=29360128 pieces=1
+I20261223 11:23:40.140945 13848 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.140966 13848 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7107b15ff000 size=29360128
+I20261223 11:23:40.156823 13856 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.157264 13850 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.157266 13849 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.157485 13853 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.157678 13854 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.157756 13851 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158110 13859 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158195 13852 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158512 13857 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158576 13860 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158617 13855 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158732 13862 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158759 13865 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158810 13867 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158866 13858 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.158880 13866 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.159006 13863 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.159014 13864 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.159027 13861 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.159060 13868 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.159082 13873 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.159085 13872 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:23:40.159127 13874 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 98 prefill/mc32 x 16 prefill 2 x 32 u=0.71 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:24:11.933884 13883 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7e75183ff000 size=16777216 pieces=1
+I20261223 11:24:11.939087 13883 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.939105 13883 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7e75183ff000 size=16777216
+I20261223 11:24:11.953677 13885 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.953692 13884 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.954948 13898 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955031 13890 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955070 13887 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955063 13896 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955404 13891 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955410 13897 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955441 13886 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955433 13888 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955452 13900 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955510 13893 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955614 13895 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955626 13892 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955651 13889 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955653 13894 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:11.955847 13899 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 99 decode/mc32 x 8 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:24:42.544317 13987 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7232167ff000 size=12582912 pieces=1
+I20261223 11:24:42.548254 13987 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:42.548262 13987 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7232167ff000 size=12582912
+I20261223 11:24:42.564388 13992 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:42.564494 13994 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:42.564677 13988 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:42.564869 13993 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:42.565057 13989 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:42.565197 13990 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:24:42.565379 13991 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 100 decode/mc32 x 16 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:25:13.167480 14003 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x79ae5edff000 size=6291456 pieces=1
+I20261223 11:25:13.172048 14003 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.172066 14003 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x79ae5edff000 size=6291456
+I20261223 11:25:13.180962 14005 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181066 14011 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181218 14017 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181257 14012 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181457 14015 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181559 14010 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181565 14014 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181695 14018 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181730 14008 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181861 14009 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181869 14006 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181886 14016 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181905 14007 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181921 14004 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:25:13.181934 14013 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 101 decode/pread x 128 (repeat 3)
+run 102 prefill/mc128 x 4 prefill 1 x 128 u=0.33 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:26:14.213156 14240 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7a49d7fff000 size=14680064 pieces=1
+I20261223 11:26:14.219065 14240 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:26:14.219089 14240 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7a49d7fff000 size=14680064
+I20261223 11:26:14.234503 14241 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:26:14.235555 14243 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:26:14.235569 14244 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:26:14.235570 14242 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 103 prefill/refill 4 x 128 prefill 2 x 128 u=0.33 (repeat 3)
+run 104 decode/mc32 x 4 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:27:15.519876 14366 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7c9be39ff000 size=6291456 pieces=1
+I20261223 11:27:15.525040 14366 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:15.525058 14366 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7c9be39ff000 size=6291456
+I20261223 11:27:15.533557 14368 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:15.533565 14369 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:15.533568 14367 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 105 prefill/mc32 x 16 prefill 16 x 32 u=0.33 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:27:45.980753 14467 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7be3cdfff000 size=46137344 pieces=1
+I20261223 11:27:45.986450 14467 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:45.986490 14467 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7be3cdfff000 size=46137344
+I20261223 11:27:46.002345 14468 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.002561 14470 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.002609 14473 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.002815 14478 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.002935 14477 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003387 14476 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003398 14475 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003413 14479 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003557 14480 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003625 14469 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003638 14481 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003697 14472 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003703 14474 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003716 14471 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.003798 14483 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.004810 14494 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.004841 14493 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.004964 14495 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.005052 14492 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.005182 14490 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.005283 14489 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.005396 14497 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.005496 14491 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.005605 14484 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.010600 14486 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.010651 14496 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.010681 14487 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.010773 14485 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.010788 14498 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.010882 14488 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:27:46.011315 14482 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 106 prefill/refill 4 x 128 prefill 4 x 128 u=0.71 (repeat 3)
+run 107 decode/pread x 128 (repeat 3)
+run 108 prefill/mc128 x 4 prefill 1 x 128 u=0.71 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:29:19.542364 14738 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7f3149fff000 size=14680064 pieces=1
+I20261223 11:29:19.547986 14738 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:29:19.548000 14738 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7f3149fff000 size=14680064
+I20261223 11:29:19.562592 14739 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:29:19.563688 14741 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:29:19.563695 14740 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:29:19.563966 14742 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 109 decode/mc32 x 8 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:29:50.194865 14834 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7273cadff000 size=6291456 pieces=1
+I20261223 11:29:50.199127 14834 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:29:50.199138 14834 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7273cadff000 size=6291456
+I20261223 11:29:50.207934 14838 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:29:50.208019 14837 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:29:50.208153 14835 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:29:50.208335 14840 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:29:50.208520 14839 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:29:50.208846 14841 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:29:50.208993 14836 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 110 prefill/mc128 x 4 prefill 4 x 128 u=0.71 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:30:20.792547 14856 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7fc24a3ff000 size=20971520 pieces=1
+I20261223 11:30:20.797374 14856 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:30:20.797385 14856 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7fc24a3ff000 size=20971520
+I20261223 11:30:20.813227 14857 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:30:20.813246 14859 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:30:20.813575 14860 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:30:20.813719 14858 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:30:20.814239 14863 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:30:20.814261 14861 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:30:20.814270 14862 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 111 mmap/mmap x 16 capped 8G (repeat 3)
+run 112 prefill/refill 4 x 128 prefill 1 x 128 u=0.71 (repeat 3)
+run 113 mmap/mmap x 16 uncapped (repeat 3)
+run 114 prefill/mc32 x 16 prefill 4 x 32 u=0.71 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:33:40.070354 15260 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x70d5805ff000 size=20971520 pieces=1
+I20261223 11:33:40.075966 15260 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.075989 15260 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x70d5805ff000 size=20971520
+I20261223 11:33:40.092185 15261 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.092298 15262 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.092320 15264 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.092965 15263 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.093640 15265 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.093639 15266 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.093652 15271 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.093667 15270 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.093873 15282 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.093928 15268 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.093959 15269 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.094172 15267 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.094189 15277 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.094205 15285 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.094209 15280 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.094211 15272 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.094229 15274 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.094226 15284 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:33:40.094262 15273 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 115 prefill/mc128 x 4 prefill 4 x 128 u=0.33 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:34:11.749807 15301 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7b27b93ff000 size=20971520 pieces=1
+I20261223 11:34:11.755079 15301 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:34:11.755097 15301 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7b27b93ff000 size=20971520
+I20261223 11:34:11.769840 15302 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:34:11.769953 15303 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:34:11.769961 15305 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:34:11.769958 15304 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:34:11.770959 15308 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:34:11.770968 15306 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+I20261223 11:34:11.770980 15307 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=128
+run 116 decode/mc32 x 16 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:34:42.474818 15394 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x738ca5fff000 size=12582912 pieces=1
+I20261223 11:34:42.479785 15394 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.479800 15394 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x738ca5fff000 size=12582912
+I20261223 11:34:42.496322 15399 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496327 15408 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496340 15409 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496346 15400 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496354 15406 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496378 15404 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496372 15401 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496394 15405 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496410 15407 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496415 15397 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496428 15403 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496446 15402 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496482 15398 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496493 15396 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:34:42.496531 15395 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 117 decode/refill 16 x 32 (repeat 3)
+run 118 decode/mc32 x 4 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:35:43.548960 15530 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x7e4b935ff000 size=12582912 pieces=1
+I20261223 11:35:43.554499 15530 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:35:43.554520 15530 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x7e4b935ff000 size=12582912
+I20261223 11:35:43.571171 15533 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:35:43.571187 15532 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+I20261223 11:35:43.571190 15531 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=32
+run 119 prefill/refill 4 x 128 prefill 4 x 128 u=0.33 (repeat 3)
+run 120 prefill/refill 4 x 128 prefill 2 x 128 u=0.71 (repeat 3)
+run 121 prefill/refill 4 x 128 prefill 1 x 128 u=0.33 (repeat 3)
+run 122 prefill/refill 4 x 128 prefill 1 x 64 u=0.71 (repeat 3)
+run 123 decode/mc64 x 4 (repeat 3)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261223 11:38:17.004149 15796 uring_file.cpp:136] [UringFile] registered fixed buffer addr=0x778212dff000 size=12582912 pieces=1
+I20261223 11:38:17.009562 15796 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+I20261223 11:38:17.009579 15796 uring_file.cpp:1351] [UringFile::register_global_buffer] registered addr=0x778212dff000 size=12582912
+I20261223 11:38:17.025432 15798 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+I20261223 11:38:17.025444 15799 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+I20261223 11:38:17.025435 15797 uring_file.cpp:433] [SharedUringRing] thread-local ring initialised queue_depth=64
+run 124 decode/refill 4 x 64 (repeat 3)
+## Decode 1536 rows
+
+| config | repeats | p50 ms | p99 ms | max ms | late % | start lag p99 ms | read cpu ms/batch | peak RSS GiB |
+|---|---|---|---|---|---|---|---|---|
+| mc32 x 16 | 3 | 2.93 (2.93..2.96) | 3.27 (3.26..3.31) | 3.33 (3.32..3.37) | 0.00 (0.00..0.00) | 0.239 (0.220..0.399) | 4.80 (4.76..5.01) | 0.02 (0.02..0.02) |
+| mc32 x 4 | 3 | 4.51 (4.41..4.53) | 5.10 (5.07..5.15) | 5.34 (5.29..5.50) | 0.00 (0.00..0.00) | 0.201 (0.162..0.217) | 2.72 (2.55..2.79) | 0.02 (0.02..0.02) |
+| mc32 x 8 | 3 | 3.18 (3.13..3.21) | 3.59 (3.55..3.62) | 3.74 (3.69..3.87) | 0.00 (0.00..0.00) | 0.224 (0.189..0.232) | 3.22 (3.17..3.22) | 0.02 (0.02..0.02) |
+| pread x 128 | 3 | 3.67 (3.48..4.41) | 5.52 (5.42..5.74) | 5.98 (5.88..6.29) | 0.00 (0.00..0.00) | 0.451 (0.294..0.589) | 10.12 (9.97..10.49) | 0.02 (0.02..0.02) |
+
+## Decode 3072 rows
+
+| config | repeats | p50 ms | p99 ms | max ms | late % | start lag p99 ms | read cpu ms/batch | peak RSS GiB |
+|---|---|---|---|---|---|---|---|---|
+| mc128 x 4 | 3 | 5.52 (5.51..5.54) | 6.02 (5.92..6.03) | 6.12 (6.10..6.32) | 0.00 (0.00..0.00) | 0.211 (0.211..0.222) | 4.25 (4.13..4.38) | 0.04 (0.04..0.04) |
+| mc255 x 4 | 3 | 5.61 (5.54..5.65) | 6.06 (6.04..6.08) | 6.26 (6.20..6.27) | 0.00 (0.00..0.00) | 0.205 (0.198..0.216) | 4.63 (4.59..4.68) | 0.04 (0.04..0.04) |
+| mc32 x 16 | 3 | 5.37 (5.37..5.42) | 5.81 (5.76..5.90) | 6.01 (5.97..6.04) | 0.00 (0.00..0.00) | 0.228 (0.222..0.229) | 8.91 (8.72..8.91) | 0.04 (0.04..0.04) |
+| mc32 x 16 no-register | 1 **<3** | 5.39 | 5.82 | 6.11 | 0.00 | 0.234 | 9.62 | 0.04 |
+| mc32 x 4 | 3 | 8.50 (8.49..8.67) | 9.56 (9.50..9.58) | 9.87 (9.72..10.09) | 3.20 (2.70..4.70) | 0.223 (0.210..0.225) | 5.22 (5.20..5.29) | 0.04 (0.04..0.04) |
+| mc32 x 8 | 3 | 5.96 (5.93..5.96) | 6.47 (6.44..6.50) | 6.76 (6.71..6.84) | 0.00 (0.00..0.00) | 0.212 (0.211..0.225) | 6.12 (5.99..6.25) | 0.04 (0.04..0.04) |
+| mc64 x 4 | 3 | 5.96 (5.93..6.03) | 6.61 (6.57..6.70) | 7.00 (6.88..7.06) | 0.00 (0.00..0.00) | 0.218 (0.216..0.270) | 4.36 (4.32..4.56) | 0.04 (0.04..0.04) |
+| pread x 128 | 3 | 6.64 (6.13..6.68) | 8.35 (8.13..8.61) | 9.18 (8.77..9.43) | 0.00 (0.00..0.10) | 0.329 (0.324..0.610) | 19.29 (18.71..19.39) | 0.03 (0.03..0.03) |
+| refill 16 x 32 | 3 | 5.41 (5.37..5.42) | 5.77 (5.73..5.78) | 5.92 (5.91..5.93) | 0.00 (0.00..0.00) | 0.256 (0.213..0.294) | 10.29 (10.26..10.33) | 0.03 (0.03..0.03) |
+| refill 4 x 128 | 3 | 5.20 (5.20..5.21) | 5.58 (5.55..5.59) | 5.73 (5.69..5.73) | 0.00 (0.00..0.00) | 0.152 (0.151..0.218) | 4.78 (4.69..4.85) | 0.03 (0.03..0.03) |
+| refill 4 x 255 | 3 | 5.17 (5.16..5.19) | 5.57 (5.56..5.63) | 5.67 (5.65..5.75) | 0.00 (0.00..0.00) | 0.208 (0.203..0.213) | 4.85 (4.81..4.89) | 0.03 (0.03..0.03) |
+| refill 4 x 64 | 3 | 5.71 (5.69..5.73) | 6.15 (6.15..6.20) | 6.41 (6.31..6.41) | 0.00 (0.00..0.00) | 0.211 (0.172..0.218) | 4.78 (4.68..5.10) | 0.03 (0.03..0.03) |
+
+## Decode with prefill unique=0.33
+
+| config | repeats | prefill in flight | p50 ms | p99 ms | max ms | late % | start lag p99 ms | read cpu ms/batch | peak RSS GiB | prefill reads/s | prefill chunk ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| mc128 x 4 prefill 1 x 128 u=0.33 | 3 | 128 (128..128) | 6.62 (6.62..6.64) | 7.08 (7.01..7.10) | 7.28 (7.19..7.36) | 0.00 (0.00..0.00) | 0.209 (0.205..0.209) | 4.43 (4.43..4.45) | 0.06 (0.06..0.06) | 334952 (326231..339045) | 193 (190..198) |
+| mc128 x 4 prefill 2 x 128 u=0.33 | 3 | 256 (256..256) | 7.74 (7.70..7.75) | 8.18 (8.13..8.24) | 8.43 (8.30..8.57) | 0.00 (0.00..0.00) | 0.245 (0.218..0.266) | 4.77 (4.75..4.80) | 0.08 (0.08..0.08) | 442591 (440571..449320) | 292 (287..293) |
+| mc128 x 4 prefill 4 x 128 u=0.33 | 3 | 512 (512..512) | 10.14 (10.13..10.17) | 10.91 (10.81..11.16) | 11.43 (11.28..11.50) | 96.80 (96.30..97.60) | 0.275 (0.274..0.278) | 5.19 (5.15..5.27) | 0.13 (0.13..0.13) | 520186 (520094..520305) | 496 (496..497) |
+| mc32 x 16 prefill 16 x 32 u=0.33 | 3 | 512 (512..512) | 11.06 (11.06..11.10) | 12.37 (12.27..12.40) | 12.92 (12.84..13.19) | 99.90 (99.80..100.00) | 0.378 (0.378..0.381) | 7.58 (7.58..7.80) | 0.38 (0.38..0.38) | 524041 (523984..524209) | 1974 (1974..1975) |
+| mc32 x 16 prefill 2 x 32 u=0.33 | 3 | 64 (64..64) | 5.87 (5.86..5.88) | 6.28 (6.24..6.33) | 6.45 (6.38..6.51) | 0.00 (0.00..0.00) | 0.470 (0.466..0.498) | 7.88 (7.87..7.89) | 0.08 (0.08..0.08) | 257218 (252466..257950) | 502 (501..512) |
+| mc32 x 16 prefill 4 x 32 u=0.33 | 3 | 128 (128..128) | 6.48 (6.48..6.49) | 6.94 (6.89..6.94) | 7.09 (7.06..7.13) | 0.00 (0.00..0.00) | 0.549 (0.512..0.568) | 7.59 (7.47..7.65) | 0.13 (0.13..0.13) | 376603 (374261..376771) | 687 (685..691) |
+| mc32 x 16 prefill 8 x 32 u=0.33 | 3 | 256 (256..256) | 7.73 (7.72..7.73) | 8.33 (8.29..8.39) | 8.69 (8.60..8.73) | 0.00 (0.00..0.00) | 0.600 (0.577..0.604) | 7.41 (7.33..7.47) | 0.21 (0.21..0.21) | 496412 (493412..496815) | 1042 (1041..1048) |
+| refill 4 x 128 prefill 1 x 128 u=0.33 | 3 | 128 (128..128) | 6.43 (6.41..6.44) | 6.78 (6.74..6.82) | 6.94 (6.87..7.03) | 0.00 (0.00..0.00) | 0.216 (0.201..0.235) | 5.38 (5.29..5.47) | 0.05 (0.05..0.05) | 390067 (381645..390901) | 166 (165..169) |
+| refill 4 x 128 prefill 1 x 64 u=0.33 | 3 | 64 (64..64) | 6.30 (6.28..6.31) | 6.65 (6.64..6.72) | 6.77 (6.74..6.84) | 0.00 (0.00..0.00) | 0.202 (0.195..0.209) | 5.03 (4.89..5.08) | 0.05 (0.05..0.05) | 384213 (382116..385854) | 168 (167..169) |
+| refill 4 x 128 prefill 2 x 128 u=0.33 | 3 | 256 (256..256) | 7.75 (7.75..7.76) | 8.18 (8.17..8.19) | 8.32 (8.32..8.38) | 0.00 (0.00..0.00) | 0.260 (0.251..0.276) | 5.61 (5.61..5.71) | 0.07 (0.07..0.07) | 479110 (477379..479343) | 270 (270..271) |
+| refill 4 x 128 prefill 4 x 128 u=0.33 | 3 | 512 (512..512) | 10.60 (10.60..10.61) | 11.82 (11.81..11.87) | 12.37 (12.04..13.81) | 98.20 (97.70..98.30) | 0.270 (0.243..0.274) | 6.45 (6.32..6.49) | 0.11 (0.11..0.11) | 520453 (520096..520691) | 497 (496..497) |
+
+## Decode with prefill unique=0.71
+
+| config | repeats | prefill in flight | p50 ms | p99 ms | max ms | late % | start lag p99 ms | read cpu ms/batch | peak RSS GiB | prefill reads/s | prefill chunk ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| mc128 x 4 prefill 1 x 128 u=0.71 | 3 | 128 (128..128) | 6.61 (6.58..6.61) | 7.08 (7.04..7.11) | 7.26 (7.23..7.37) | 0.00 (0.00..0.00) | 0.215 (0.207..0.229) | 4.45 (4.38..4.65) | 0.09 (0.09..0.09) | 327673 (325996..342821) | 423 (404..425) |
+| mc128 x 4 prefill 2 x 128 u=0.71 | 3 | 256 (256..256) | 7.71 (7.71..7.75) | 8.22 (8.15..8.22) | 8.50 (8.38..8.58) | 0.00 (0.00..0.00) | 0.240 (0.214..0.242) | 4.75 (4.60..4.77) | 0.13 (0.13..0.13) | 455393 (447761..457156) | 609 (604..618) |
+| mc128 x 4 prefill 4 x 128 u=0.71 | 3 | 512 (512..512) | 10.14 (10.13..10.18) | 10.90 (10.68..10.96) | 11.25 (11.18..11.28) | 95.20 (95.00..95.60) | 0.272 (0.258..0.277) | 5.33 (5.09..5.39) | 0.22 (0.22..0.22) | 522640 (520651..522746) | 1062 (1062..1062) |
+| mc32 x 16 prefill 16 x 32 u=0.71 | 3 | 512 (512..512) | 11.07 (11.02..11.09) | 12.37 (12.34..12.37) | 12.96 (12.82..13.02) | 99.60 (99.30..99.80) | 0.410 (0.400..0.421) | 7.58 (7.48..7.67) | 0.77 (0.77..0.77) | 529320 (529223..529910) | 4198 (4192..4200) |
+| mc32 x 16 prefill 2 x 32 u=0.71 | 3 | 64 (64..64) | 5.91 (5.86..5.91) | 6.32 (6.31..6.36) | 6.53 (6.43..6.61) | 0.00 (0.00..0.00) | 0.476 (0.463..0.510) | 8.00 (7.79..8.02) | 0.13 (0.13..0.13) | 257419 (255915..257484) | 1078 (1078..1084) |
+| mc32 x 16 prefill 4 x 32 u=0.71 | 3 | 128 (128..128) | 6.50 (6.47..6.51) | 6.93 (6.90..7.00) | 7.08 (7.05..7.09) | 0.00 (0.00..0.00) | 0.555 (0.497..0.561) | 7.61 (7.56..7.88) | 0.22 (0.22..0.22) | 377042 (374949..378792) | 1471 (1465..1480) |
+| mc32 x 16 prefill 8 x 32 u=0.71 | 3 | 256 (256..256) | 7.74 (7.73..7.74) | 8.26 (8.26..8.33) | 8.61 (8.60..8.76) | 0.00 (0.00..0.00) | 0.586 (0.566..0.592) | 7.43 (7.26..7.45) | 0.40 (0.40..0.40) | 497813 (496414..499864) | 2230 (2222..2237) |
+| refill 4 x 128 prefill 1 x 128 u=0.71 | 3 | 128 (128..128) | 6.43 (6.43..6.43) | 6.75 (6.73..6.75) | 6.95 (6.85..6.98) | 0.00 (0.00..0.00) | 0.218 (0.206..0.279) | 5.22 (5.18..5.32) | 0.07 (0.07..0.07) | 374040 (373199..379924) | 370 (365..371) |
+| refill 4 x 128 prefill 1 x 64 u=0.71 | 3 | 64 (64..64) | 6.28 (6.28..6.31) | 6.66 (6.64..6.68) | 6.79 (6.78..6.82) | 0.00 (0.00..0.00) | 0.182 (0.160..0.188) | 5.19 (5.13..5.37) | 0.07 (0.07..0.07) | 385287 (383188..386611) | 360 (358..362) |
+| refill 4 x 128 prefill 2 x 128 u=0.71 | 3 | 256 (256..256) | 7.74 (7.72..7.77) | 8.20 (8.16..8.23) | 8.42 (8.32..8.44) | 0.00 (0.00..0.00) | 0.247 (0.220..0.276) | 5.58 (5.55..5.59) | 0.12 (0.12..0.12) | 484011 (482529..484469) | 572 (572..574) |
+| refill 4 x 128 prefill 4 x 128 u=0.71 | 3 | 512 (512..512) | 10.94 (10.53..10.98) | 11.81 (11.79..12.03) | 12.55 (12.29..12.78) | 97.30 (97.10..98.50) | 0.247 (0.244..0.249) | 6.49 (6.30..6.52) | 0.21 (0.21..0.21) | 511605 (508792..523192) | 1084 (1060..1090) |
+
+## Mmap
+
+| config | repeats | p50 ms | p99 ms | max ms | late % | start lag p99 ms | read cpu ms/batch | page cache GiB | cgroup peak GiB | major faults |
+|---|---|---|---|---|---|---|---|---|---|---|
+| mmap x 128 capped 8G | 3 | 8.06 (7.80..8.51) | 13.70 (12.68..14.43) | 16.49 (15.99..16.81) | 40.60 (29.10..44.20) | 3.667 (0.657..4.151) | 58.51 (52.98..58.70) | 7.52 (7.52..7.52) | 8.00 (8.00..8.00) | 2835802 (2835408..2836112) |
+| mmap x 128 uncapped | 3 | 5.27 (5.25..5.45) | 6.64 (6.50..6.77) | 7.18 (6.97..7.61) | 0.00 (0.00..0.00) | 0.379 (0.328..0.602) | 26.04 (25.61..26.09) | 22.66 (22.66..22.66) | n/a | 2506089 (2505513..2506784) |
+| mmap x 16 capped 8G | 3 | 26.45 (25.60..26.75) | 39.15 (36.31..59.54) | 42.72 (40.64..106.57) | 100.00 (100.00..100.00) | 9.184 (6.347..29.574) | 51.11 (49.57..52.12) | 7.52 (7.51..7.52) | 8.00 (8.00..8.00) | 2835510 (2835230..2835586) |
+| mmap x 16 uncapped | 3 | 20.49 (19.99..20.81) | 30.40 (28.98..30.58) | 41.52 (41.37..41.95) | 100.00 (100.00..100.00) | 0.553 (0.218..0.623) | 23.43 (23.05..24.05) | 22.66 (22.66..22.66) | n/a | 2506593 (2506219..2507585) |
+
+## fio 4k random read
+
+| config | repeats | IOPS | MiB/s | p50 ms | p99 ms |
+|---|---|---|---|---|---|
+| 4k randread depth 1024 | 1 **<3** | 610856 | 2386 | 1.6630 | 2.0070 |
+| 4k randread depth 128 | 1 **<3** | 575147 | 2247 | 0.1997 | 0.4731 |
+| 4k randread depth 512 | 1 **<3** | 610567 | 2385 | 0.8315 | 1.0895 |
+
+fewer than 3 repeats: mc32 x 16 no-register
